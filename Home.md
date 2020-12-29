@@ -6,7 +6,7 @@
 
 > 인용
 
-'''
+```
 
 public class Main {
 	
@@ -19,4 +19,4 @@ public class Main {
 	}
 }
 
-'''
+```
