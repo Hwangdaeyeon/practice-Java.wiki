@@ -1,22 +1,13 @@
-## 제목
-본문
+## 1일차
+java 공부
 
-* 리스트 1
-* 리스트 2
+* jdk 설치
+* GitHub 연결
 
-> 인용
+> 공부방법과 기본 환경설정
 
 ```
+파트1. 시작
 
-public class Main {
-	
-	public static final int SCREEN_WIDTH = 1280;
-	public static final int SCREEN_HEIGHT = 720;
-
-	public static void main(String[] args) {
-		
-		new PhampletSource();
-	}
-}
-
+jdk -> Git -> commit(변경내용) ->
 ```
